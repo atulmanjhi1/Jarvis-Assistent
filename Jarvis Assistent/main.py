@@ -9,7 +9,6 @@ import pygame
 import os
 
 # pip install pocketsphinx
-
 recognizer = sr.Recognizer()
 engine = pyttsx3.init() 
 newsapi = "d57e4f16b51e4a059b5e636829c2f624"
